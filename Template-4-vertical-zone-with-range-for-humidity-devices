@@ -4,97 +4,97 @@ path: humidity-percentage-statistic
 icon: mdi:water-percent
 cards:
   - type: horizontal-stack
+    title: Humidity Statistics
     cards:
       - type: vertical-stack
-        cards:
-          - type: conditional
-            conditions:
-              - condition: numeric_state
-                entity: 
-                above: 0
-                below: 26
-            card:
-              type: entity
-              state_color: true
-              entity: 
-          - type: conditional
-            conditions:
-              - condition: numeric_state
-                entity: 
-                above: 0
-                below: 26
-            card:
-              type: entity
-              state_color: true
-              entity: 
         title: Entre 0% et 25%
-      - type: vertical-stack
         cards:
           - type: conditional
             conditions:
               - condition: numeric_state
-                entity: 
-                above: 25
-                below: 51
+                entity: sensor.salon_humidite  # À CONFIRMER : nom d'entité supposé
+                above: -0.01
+                below: 25.5
             card:
               type: entity
+              entity: sensor.salon_humidite  # À CONFIRMER : nom d'entité supposé
               state_color: true
-              entity: 
           - type: conditional
             conditions:
               - condition: numeric_state
-                entity: 
-                above: 25
-                below: 51
+                entity: sensor.chambre_humidite  # À CONFIRMER : nom d'entité supposé
+                above: -0.01
+                below: 25.5
             card:
               type: entity
+              entity: sensor.chambre_humidite  # À CONFIRMER : nom d'entité supposé
               state_color: true
-              entity: 
+      - type: vertical-stack
         title: Entre 26% et 50%
-      - type: vertical-stack
         cards:
           - type: conditional
             conditions:
               - condition: numeric_state
-                entity: 
-                above: 50
-                below: 76
+                entity: sensor.salon_humidite  # À CONFIRMER : nom d'entité supposé
+                above: 25.5
+                below: 50.5
             card:
               type: entity
+              entity: sensor.salon_humidite  # À CONFIRMER : nom d'entité supposé
               state_color: true
-              entity: 
           - type: conditional
             conditions:
               - condition: numeric_state
-                entity: 
-                above: 50
-                below: 76
+                entity: sensor.chambre_humidite  # À CONFIRMER : nom d'entité supposé
+                above: 25.5
+                below: 50.5
             card:
               type: entity
+              entity: sensor.chambre_humidite  # À CONFIRMER : nom d'entité supposé
               state_color: true
-              entity: 
+      - type: vertical-stack
         title: Entre 51% et 75%
-      - type: vertical-stack
         cards:
           - type: conditional
             conditions:
               - condition: numeric_state
-                entity: 
-                above: 76
-                below: 100.1
+                entity: sensor.salon_humidite  # À CONFIRMER : nom d'entité supposé
+                above: 50.5
+                below: 75.5
             card:
               type: entity
+              entity: sensor.salon_humidite  # À CONFIRMER : nom d'entité supposé
               state_color: true
-              entity: 
           - type: conditional
             conditions:
               - condition: numeric_state
-                entity: 
-                above: 76
-                below: 100.1
+                entity: sensor.chambre_humidite  # À CONFIRMER : nom d'entité supposé
+                above: 50.5
+                below: 75.5
             card:
               type: entity
+              entity: sensor.chambre_humidite  # À CONFIRMER : nom d'entité supposé
               state_color: true
-              entity: 
+      - type: vertical-stack
         title: Entre 76% et 100%
-    title: Humidity Statistics
+        cards:
+          - type: conditional
+            conditions:
+              - condition: numeric_state
+                entity: sensor.salon_humidite  # À CONFIRMER : nom d'entité supposé
+                above: 75.5
+                below: 100.01
+            card:
+              type: entity
+              entity: sensor.salon_humidite  # À CONFIRMER : nom d'entité supposé
+              state_color: true
+          - type: conditional
+            conditions:
+              - condition: numeric_state
+                entity: sensor.chambre_humidite  # À CONFIRMER : nom d'entité supposé
+                above: 75.5
+                below: 100.01
+            card:
+              type: entity
+              entity: sensor.chambre_humidite  # À CONFIRMER : nom d'entité supposé
+              state_color: true
