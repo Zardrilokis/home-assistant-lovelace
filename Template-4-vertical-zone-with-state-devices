@@ -4,89 +4,89 @@ icon: mdi:lamps
 title: Lamps State
 cards:
   - type: horizontal-stack
+    title: Lights State
     cards:
       - type: vertical-stack
+        title: Allumé
         cards:
           - type: conditional
             conditions:
               - condition: state
-                entity: 
+                entity: light.salon  # À CONFIRMER : nom d'entité supposé
                 state: "on"
             card:
               type: entity
-              entity: 
+              entity: light.salon  # À CONFIRMER : nom d'entité supposé
               state_color: true
           - type: conditional
             conditions:
               - condition: state
-                entity: 
+                entity: light.cuisine  # À CONFIRMER : nom d'entité supposé
                 state: "on"
             card:
               type: entity
-              entity: 
+              entity: light.cuisine  # À CONFIRMER : nom d'entité supposé
               state_color: true
-        title: Allumer
       - type: vertical-stack
+        title: Éteint
         cards:
           - type: conditional
             conditions:
               - condition: state
-                entity: 
+                entity: light.salon  # À CONFIRMER : nom d'entité supposé
                 state: "off"
             card:
               type: entity
-              entity: 
+              entity: light.salon  # À CONFIRMER : nom d'entité supposé
               state_color: true
           - type: conditional
             conditions:
               - condition: state
-                entity: 
+                entity: light.cuisine  # À CONFIRMER : nom d'entité supposé
                 state: "off"
             card:
               type: entity
-              entity: 
+              entity: light.cuisine  # À CONFIRMER : nom d'entité supposé
               state_color: true
-        title: Eteint
       - type: vertical-stack
-        cards:
-          - type: conditional
-            conditions:
-              - condition: state
-                entity: 
-                state: unknown
-            card:
-              type: entity
-              entity: 
-              state_color: true
-          - type: conditional
-            conditions:
-              - condition: state
-                entity: 
-                state: unknown
-            card:
-              type: entity
-              entity: 
-              state_color: true
         title: Inconnu
-      - type: vertical-stack
         cards:
           - type: conditional
             conditions:
               - condition: state
-                entity: 
-                state: unavailable
+                entity: light.salon  # À CONFIRMER : nom d'entité supposé
+                state: unknown
             card:
               type: entity
-              entity: 
+              entity: light.salon  # À CONFIRMER : nom d'entité supposé
               state_color: true
           - type: conditional
             conditions:
               - condition: state
-                entity: 
+                entity: light.cuisine  # À CONFIRMER : nom d'entité supposé
+                state: unknown
+            card:
+              type: entity
+              entity: light.cuisine  # À CONFIRMER : nom d'entité supposé
+              state_color: true
+      - type: vertical-stack
+        title: Indisponible
+        cards:
+          - type: conditional
+            conditions:
+              - condition: state
+                entity: light.salon  # À CONFIRMER : nom d'entité supposé
                 state: unavailable
             card:
               type: entity
-              entity: 
+              entity: light.salon  # À CONFIRMER : nom d'entité supposé
               state_color: true
-        title: Indisponible
-    title: Lights State
+          - type: conditional
+            conditions:
+              - condition: state
+                entity: light.cuisine  # À CONFIRMER : nom d'entité supposé
+                state: unavailable
+            card:
+              type: entity
+              entity: light.cuisine  # À CONFIRMER : nom d'entité supposé
+              state_color: true

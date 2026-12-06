@@ -1,119 +1,119 @@
 type: panel
-path: Temperature-statistic
+path: temperature-statistic
 title: Temperature - Statistic
 icon: mdi:thermometer
 cards:
   - type: horizontal-stack
+    title: Temperature Statistics
     cards:
       - type: vertical-stack
+        title: Inférieur à 0°
         cards:
           - type: conditional
             conditions:
               - condition: numeric_state
-                entity: 
+                entity: sensor.salon_temperature  # À CONFIRMER : nom d'entité supposé
                 below: 0
             card:
               type: entity
+              entity: sensor.salon_temperature  # À CONFIRMER : nom d'entité supposé
               state_color: true
-              entity: 
           - type: conditional
             conditions:
               - condition: numeric_state
-                entity: 
+                entity: sensor.chambre_temperature  # À CONFIRMER : nom d'entité supposé
                 below: 0
             card:
               type: entity
+              entity: sensor.chambre_temperature  # À CONFIRMER : nom d'entité supposé
               state_color: true
-              entity: 
-        title: Inférieur à 0
       - type: vertical-stack
-        cards:
-          - type: conditional
-            conditions:
-              - condition: numeric_state
-                entity: 
-                above: -1
-                below: 11
-            card:
-              type: entity
-              state_color: true
-              entity: 
-          - type: conditional
-            conditions:
-              - condition: numeric_state
-                entity: 
-                above: -1
-                below: 11
-            card:
-              type: entity
-              state_color: true
-              entity: 
         title: Entre 0° et 10°
-      - type: vertical-stack
         cards:
           - type: conditional
             conditions:
               - condition: numeric_state
-                entity: 
-                above: 11
-                below: 21
+                entity: sensor.salon_temperature  # À CONFIRMER : nom d'entité supposé
+                above: -0.01
+                below: 10.5
             card:
               type: entity
+              entity: sensor.salon_temperature  # À CONFIRMER : nom d'entité supposé
               state_color: true
-              entity: 
           - type: conditional
             conditions:
               - condition: numeric_state
-                entity: 
-                above: 11
-                below: 21
+                entity: sensor.chambre_temperature  # À CONFIRMER : nom d'entité supposé
+                above: -0.01
+                below: 10.5
             card:
               type: entity
+              entity: sensor.chambre_temperature  # À CONFIRMER : nom d'entité supposé
               state_color: true
-              entity: 
+      - type: vertical-stack
         title: Entre 11° et 20°
-      - type: vertical-stack
         cards:
           - type: conditional
             conditions:
               - condition: numeric_state
-                entity: 
-                above: 21
-                below: 31
+                entity: sensor.salon_temperature  # À CONFIRMER : nom d'entité supposé
+                above: 10.5
+                below: 20.5
             card:
               type: entity
+              entity: sensor.salon_temperature  # À CONFIRMER : nom d'entité supposé
               state_color: true
-              entity: 
           - type: conditional
             conditions:
               - condition: numeric_state
-                entity: 
-                above: 21
-                below: 31
+                entity: sensor.chambre_temperature  # À CONFIRMER : nom d'entité supposé
+                above: 10.5
+                below: 20.5
             card:
               type: entity
+              entity: sensor.chambre_temperature  # À CONFIRMER : nom d'entité supposé
               state_color: true
-              entity: 
+      - type: vertical-stack
         title: Entre 21° et 30°
-      - type: vertical-stack
         cards:
           - type: conditional
             conditions:
               - condition: numeric_state
-                entity: 
-                above: 31
+                entity: sensor.salon_temperature  # À CONFIRMER : nom d'entité supposé
+                above: 20.5
+                below: 30.5
             card:
               type: entity
+              entity: sensor.salon_temperature  # À CONFIRMER : nom d'entité supposé
               state_color: true
-              entity: 
           - type: conditional
             conditions:
               - condition: numeric_state
-                entity: 
-                above: 31
+                entity: sensor.chambre_temperature  # À CONFIRMER : nom d'entité supposé
+                above: 20.5
+                below: 30.5
             card:
               type: entity
+              entity: sensor.chambre_temperature  # À CONFIRMER : nom d'entité supposé
               state_color: true
-              entity: 
+      - type: vertical-stack
         title: Supérieur à 30°
-    title: Temperature Statistics
+        cards:
+          - type: conditional
+            conditions:
+              - condition: numeric_state
+                entity: sensor.salon_temperature  # À CONFIRMER : nom d'entité supposé
+                above: 30.5
+            card:
+              type: entity
+              entity: sensor.salon_temperature  # À CONFIRMER : nom d'entité supposé
+              state_color: true
+          - type: conditional
+            conditions:
+              - condition: numeric_state
+                entity: sensor.chambre_temperature  # À CONFIRMER : nom d'entité supposé
+                above: 30.5
+            card:
+              type: entity
+              entity: sensor.chambre_temperature  # À CONFIRMER : nom d'entité supposé
+              state_color: true
